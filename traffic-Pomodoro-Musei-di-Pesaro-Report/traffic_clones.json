@@ -6088,14 +6088,14 @@
       "uniques": 4
     },
     {
-      "timestamp": "2026-11-30T00:00:00Z",
-      "count": 18,
-      "uniques": 11
-    },
-    {
       "timestamp": "2026-12-01T00:00:00Z",
       "count": 16,
       "uniques": 10
+    },
+    {
+      "timestamp": "2026-11-30T00:00:00Z",
+      "count": 18,
+      "uniques": 11
     },
     {
       "timestamp": "2026-12-02T00:00:00Z",

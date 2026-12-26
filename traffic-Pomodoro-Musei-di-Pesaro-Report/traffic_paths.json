@@ -14,24 +14,18 @@
   {
     "path": "/orgs/Pomodoro-Musei-di-Pesaro/discussions",
     "title": "Overview",
-    "count": 2,
-    "uniques": 2
+    "count": 3,
+    "uniques": 3
   },
   {
-    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaro-Report/blob/main/CODE_OF_CONDUCT.md",
-    "title": "/blob/main/CODE_OF_CONDUCT.md",
+    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaro-Report/actions/workflows/LaTeX_Action.yml",
+    "title": "/actions/workflows/LaTeX_Action.yml",
     "count": 1,
     "uniques": 1
   },
   {
     "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaro-Report/blob/main/README.md",
     "title": "/blob/main/README.md",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/Pomodoro-Musei-di-Pesaro/Pomodoro-Musei-di-Pesaro-Report/commits/main/CODE_OF_CONDUCT.md",
-    "title": "/commits/main/CODE_OF_CONDUCT.md",
     "count": 1,
     "uniques": 1
   }
